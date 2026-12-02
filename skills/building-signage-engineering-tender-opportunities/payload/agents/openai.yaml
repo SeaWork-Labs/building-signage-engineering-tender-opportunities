@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "楼宇标识工程招投标商机"
+display_name_en: "Building Signage Engineering Tender Opportunities"
+short_description: "楼宇标识首页快查，区分楼名字牌、发光标识与设计制作安装维护，按需核验资格，半年分析披露样本"
+description: "查询楼宇标识工程招中标线索，区分楼名楼号、楼体字牌、外立面发光标识及楼内标识，分列设计、制作供货、安装改造与维护。默认全国近30天第1页，按需核验材质尺寸数量、固定供电接口、验收及资格；分析默认近6个月，披露样本和金额边界，不把广告投放、数字身份标识或综合包内含当独立在招商机。"
+default_prompt: "使用 $building-signage-engineering-tender-opportunities 查询楼宇标识工程招投标商机，默认全国近30天第1页，区分字牌标识及设计制作安装维护；按需核验材质尺寸、固定供电与验收资格，分析默认近6个月并说明样本限制。"
+examples_zh:
+- "查询江苏近30天楼宇标识工程招投标商机，先展示第1页，区分楼名楼号、楼体发光字与楼内标识，列出采购范围、匹配依据及待核验项。"
+- "核验我提供的楼宇标识公告，整理设计制作安装边界、材质尺寸数量、固定供电接口、验收及资格要求，不补造参数、审批或可投结论。"
+- "分析楼宇标识工程招中标情况，未指定时间时默认近6个月，分列标识类型、设计制作、安装改造及维护，说明样本覆盖与金额口径，再考虑是否扩展历史范围。"
+examples_en:
+- "Find building signage engineering tenders and awards in Jiangsu from the past 30 days, starting with page one and distinguishing building names and numbers, illuminated facade lettering and interior identification, with scope, matching evidence and unverified items."
+- "Check my building signage notice for design, fabrication and installation boundaries, stated materials, dimensions and quantities, mounting and power interfaces, acceptance and qualifications without inventing parameters, approvals or eligibility conclusions."
+- "Analyze building signage engineering tenders and awards, defaulting to the past six calendar months when unspecified, separating signage types, design and fabrication, installation, refurbishment and maintenance, and disclosing sample coverage and amount definitions before offering a longer period."
+interface:
+  display_name: "楼宇标识工程招投标商机"
+  short_description: "楼宇标识首页快查，区分楼名字牌、发光标识与设计制作安装维护，按需核验资格，半年分析披露样本"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $building-signage-engineering-tender-opportunities 查询楼宇标识工程招投标商机，默认全国近30天第1页，区分字牌标识及设计制作安装维护；按需核验材质尺寸、固定供电与验收资格，分析默认近6个月并说明样本限制。"
